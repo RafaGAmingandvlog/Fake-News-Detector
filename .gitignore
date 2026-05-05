@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Models
+models/
+*.pkl
+*.joblib
+
+# Data
+data/
+*.csv
+
+# Logs
+logs/
+
+# Environment
+venv/
+.env
